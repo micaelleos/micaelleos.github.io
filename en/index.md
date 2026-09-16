@@ -106,6 +106,10 @@ permalink: /en/
             <div class="carousel-wrapper">
             <div class="badges-track">
             <div class="badge-item">
+                <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="a0bec0da-e538-4066-8ef6-8ac7397c3729" data-share-badge-host="https://www.credly.com"></div>
+                <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+            </div>
+            <div class="badge-item">
                 <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="08294967-be69-4efa-817f-af0ce1e2952c" data-share-badge-host="https://www.credly.com">
                 </div>
                 <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
