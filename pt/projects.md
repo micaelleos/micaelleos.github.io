@@ -1,7 +1,7 @@
 ### Jordan AI English Tutor
 Descrição: Jordan é um professor de inglês com IA que identifica exatamente onde você está e te desafia na medida certa — nunca fácil demais, nunca difícil demais. Sessões de voz, prática de escrita e lições que crescem com você.
 Imagem: /assets/img/projects/ChatGPT Image 12 de mai. de 2026, 09_29_33.png
-Link: https://jordan-english-teacher.web.app/
+Link: https://jordanenglish.com.br/
 
 ### Estella Tutora de Español con IAa
 Descrição: Estella é uma professora de espanhol com IA que identifica exatamente onde você está e te desafia na medida certa — nem fácil demais, nem difícil demais. Sessões de voz, escrita e lições que evoluem conforme você evolui.
