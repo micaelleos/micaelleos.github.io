@@ -18,10 +18,10 @@ Description: Artificial intelligence to analyze ESG reports, detect greenwashing
 Image: /assets/img/projects/DALL·E 2025-01-11 18.03.09 - A sleek and modern digital card showcasing a technology-themed design. The card highlights the concept of ESG (Environmental, Social, and Governance) .webp
 Link: https://greenwashingagent.streamlit.app/
 
-### Functional AI Agent for Jira
-Description: Effortlessly create functional documentation with AI and integrate directly with Jira. Generate, refine, and export User Stories to your Jira project in just a few clicks! 🚀
+### SpecFlow AI
+Description: Describe a feature in your own words and the agent writes the epic, stories and tasks in Jira, ready for a coding agent like Claude Code or Cursor to implement. It asks about what's missing instead of making it up, flags what needs a human, and creates nothing until you confirm. 🚀
 Image: /assets/img/projects/DALL·E 2025-01-11 22.58.47 - A sleek and futuristic digital card showcasing an AI-powered tool for creating functional documentation and integrating with Jira. The card features a.webp
-Link: https://functionalagent.streamlit.app/
+Link: https://specsflow-ai.web.app/
 
 ### YoutubeQA
 Description: Conversational Agent for Exploring YouTube Videos. A conversational assistant that uses YouTube video transcriptions to answer questions, provide summaries, and highlight important moments with timestamps.
