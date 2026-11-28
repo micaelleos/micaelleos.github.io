@@ -88,14 +88,16 @@ a:hover {
 
 .portfolio-image {
     flex: 0 0 300px;
+    align-self: center; /* Não estica a imagem até a altura do texto */
     overflow: hidden;
     border-radius: 20px;
 }
 
+/* Mostra a imagem inteira, na proporção original, sem recortes */
 .portfolio-image img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
+    object-fit: contain;
     display: block;
     transition: transform 0.3s ease;
 }
@@ -158,7 +160,8 @@ a:hover {
 
     .portfolio-image {
         width: 100%;
-        height: 250px;
+        height: auto;
+        flex-basis: auto;
         order: -1;  /* Move a imagem para o topo */
         border-radius: 20px 20px 0 0;  /* Arredonda apenas os cantos superiores */
     }
