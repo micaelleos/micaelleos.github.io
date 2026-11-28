@@ -20,7 +20,7 @@ Link: https://greenwashingagent.streamlit.app/
 
 ### SpecFlow AI
 Description: Describe a feature in your own words and the agent writes the epic, stories and tasks in Jira, ready for a coding agent like Claude Code or Cursor to implement. It asks about what's missing instead of making it up, flags what needs a human, and creates nothing until you confirm. 🚀
-Image: /assets/img/projects/DALL·E 2025-01-11 22.58.47 - A sleek and futuristic digital card showcasing an AI-powered tool for creating functional documentation and integrating with Jira. The card features a.webp
+Image: /assets/img/projects/specflow-ai.png
 Link: https://specsflow-ai.web.app/
 
 ### YoutubeQA
