@@ -1,6 +1,6 @@
 ### Jordan AI English Tutor
 Description: Jordan is an AI English teacher that identifies exactly where you are and challenges you at just the right level — never too easy, never too hard. Voice sessions, writing practice, and lessons that grow as you grow.
-Image: /assets/img/projects/ChatGPT Image 12 de mai. de 2026, 09_29_33.png
+Image: /assets/img/projects/jordan.png
 Link: https://jordanenglish.com.br/
 
 ### Estella AI Spanish Tutor
