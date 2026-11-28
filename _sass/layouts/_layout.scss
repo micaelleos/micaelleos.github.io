@@ -13,7 +13,7 @@
   top: 0; /* Define o ponto de sticky no topo */
   z-index: 19; /* Garante que a navegação esteja acima de outros elementos */
   background-color: rgb(255, 255, 255); /* Fundo sólido para a barra */
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra abaixo da navegação */
+  border-bottom: 1px solid #e5e7eb; /* Linha sutil abaixo da navegação */
   overflow: auto;
   
 }
@@ -64,8 +64,9 @@
 }
 
 .nav a {
-  color: #333;
-  font-family: 'Arial', sans-serif;
+  color: #1f2937;
+  font-family: $sans-serif;
+  font-weight: 500;
   padding: 0.5rem 1rem; /* Padding vertical e horizontal */
   display: inline-block;
   text-decoration: none;

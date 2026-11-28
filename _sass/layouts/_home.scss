@@ -24,9 +24,9 @@
 }
 
 :root {
-  --primary-color: #b874e3;
-  --secondary-color: #7199ab;
-  --text-color: #333;
+  --primary-color: #4c3d7a;
+  --secondary-color: #2e2650;
+  --text-color: #1f2937;
   --bg-color: #f9f9f9;
 }
 
@@ -37,7 +37,7 @@
 }
 
 .hero {
-  background: linear-gradient(135deg, #b8d7e5, #ca95eb);
+  background: linear-gradient(135deg, #111827 0%, #1f2937 55%, #2e2650 100%);
   color: #fff;
   padding: 150px 0 100px;
   text-align: center;
@@ -45,6 +45,9 @@
 
 .hero h1 {
   font-size: 2.5rem;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: -0.02em;
   margin-bottom: 20px;
   animation: fadeInUp 1s ease;
 }
@@ -52,7 +55,7 @@
 .hero p {
   margin-bottom: 30px;
   font-size: 1.2rem;
-  color: #666;
+  color: rgba(255, 255, 255, 0.78);
   animation: fadeInUp 1s ease 0.2s;
   opacity: 0;
   animation-fill-mode: forwards;
@@ -61,12 +64,12 @@
 .btn {
   display: inline-block;
   background-color: #fff;
-  color: #9970b3;
-  font-family: "Helvetica Neue","Segoe UI",Helvetica,Arial,sans-serif;
-  padding: 12px 30px;
-  border-radius: 30px;
+  color: #1f2937;
+  font-family: $sans-serif;
+  padding: 12px 28px;
+  border-radius: 6px;
   text-decoration: none;
-  font-weight: bold;
+  font-weight: 600;
   transition: all 0.3s ease;
   animation: fadeInUp 1s ease 0.4s;
   opacity: 0;
@@ -76,8 +79,8 @@
 .btn:hover {
   background-color: var(--primary-color);
   color: #fff;
-  transform: translateY(-3px);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
 section {
@@ -127,7 +130,7 @@ section {
 }
 
 .specialty-item:hover {
-  transform: translateY(-5px);
+  transform: translateY(-2px);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
@@ -184,7 +187,7 @@ section {
 
 /* Efeito hover */
 .badge-item:hover {
-  transform: translateY(-5px);
+  transform: translateY(-2px);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
 
@@ -248,7 +251,7 @@ section {
 }
 
 .project-item:hover {
-  transform: translateY(-5px);
+  transform: translateY(-2px);
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
@@ -302,7 +305,7 @@ project-image img {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: #333;
+  background: #1f2937;
   color: #fff;
   border: none;
   padding: 0.5rem 1rem;
@@ -321,7 +324,7 @@ project-image img {
 
 .carousel-prev:hover,
 .carousel-next:hover {
-  background: #555;
+  background: var(--primary-color);
 }
 
 .caixa {
@@ -348,7 +351,7 @@ project-image img {
 }
 
 .post2:hover {
-  transform: translateY(-5px);
+  transform: translateY(-2px);
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
 
@@ -386,8 +389,9 @@ project-image img {
   background-color: var(--primary-color);
   color: #fff;
   text-decoration: none;
-  border-radius: 5px;
+  border-radius: 6px;
   font-size: 0.9rem;
+  font-weight: 600;
   transition: background-color 0.3s ease;
   margin: 0 20px 20px;
 }
@@ -458,7 +462,7 @@ project-image img {
 
 /* Estilo para o LinkedIn */
 .social-btn.linkedin {
-  background-color: #0077b5;
+  background-color: #1f2937;
   color: white;
 }
 
@@ -468,7 +472,7 @@ project-image img {
 
 /* Estilo para o GitHub */
 .social-btn.github {
-  background-color: #333;
+  background-color: #1f2937;
   color: white;
 }
 
@@ -478,7 +482,7 @@ project-image img {
 
 /* Estilo para o Email */
 .social-btn.email {
-  background-color: #d14836;
+  background-color: #1f2937;
   color: white;
 }
 
