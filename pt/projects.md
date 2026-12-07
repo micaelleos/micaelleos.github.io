@@ -23,6 +23,11 @@ Descrição: Fotografe uma placa de circuito impresso e veja os defeitos de fabr
 Imagem: /assets/img/projects/pcb-inspect.png
 Link: https://github.com/micaelleos/PCB-Inspect
 
+### VIZORA: Fluxo de Clientes no Varejo com Visão Computacional
+Descrição: Transforma as câmeras de segurança que a loja já tem em mapas de calor, trajetórias, tempo de permanência e conversão de parada por zona, desenhados sobre a planta baixa. Várias câmeras viram uma contagem só, sem reconhecimento facial e sem imagens saindo da loja. Usa YOLO para detectar pessoas, backend em FastAPI no Cloud Run com Firestore e painel em React. 🛍️
+Imagem: /assets/img/projects/vizora.jpg
+Link: https://vizora-7f1f8.web.app/
+
 ### GRI SCORE: Análise de Relatórios ESG com IA
 Descrição: Inteligência artificial para analisar relatórios ESG, detectar greenwashing e avaliar riscos com precisão. Inclui busca interativa via chat inteligente (RAG).
 Imagem: /assets/img/projects/DALL·E 2025-01-11 18.03.09 - A sleek and modern digital card showcasing a technology-themed design. The card highlights the concept of ESG (Environmental, Social, and Governance) .webp

@@ -23,6 +23,11 @@ Description: Photograph a printed circuit board and see manufacturing defects ma
 Image: /assets/img/projects/pcb-inspect.png
 Link: https://github.com/micaelleos/PCB-Inspect
 
+### VIZORA: Retail Customer Flow with Computer Vision
+Description: Turns the security cameras a store already has into heatmaps, trajectories, dwell time and stop conversion per zone, drawn over the floor plan. Multiple cameras become a single count, with no facial recognition and no images leaving the store. Uses YOLO for person detection, a FastAPI backend on Cloud Run with Firestore, and a React dashboard. 🛍️
+Image: /assets/img/projects/vizora.jpg
+Link: https://vizora-7f1f8.web.app/
+
 ### GRI SCORE: ESG Report Analysis with AI
 Description: Artificial intelligence to analyze ESG reports, detect greenwashing, and accurately assess risks. Includes interactive search via smart chat (RAG).
 Image: /assets/img/projects/DALL·E 2025-01-11 18.03.09 - A sleek and modern digital card showcasing a technology-themed design. The card highlights the concept of ESG (Environmental, Social, and Governance) .webp
